@@ -63,7 +63,7 @@ python simulation.py 100000 --geschwindigkeit 50 --erkennungsraten "0.80,0.90,1.
 | `durchlaeufe` | int | 100000 | Anzahl der Simulationsdurchläufe |
 | `--geschwindigkeit` | float | 30 | Fahrzeuggeschwindigkeit in km/h |
 | `--reaktionszeit` | float | 0.1 | Reaktionszeit des Systems in Sekunden |
-| `--erkennungsraten` | str | 0.80,0.85,0.90,0.95,0.99,1.00 | Komma-getrennte Erkennungsraten (0–1) |
+| `--erkennungsraten` | str | 0.95 | Komma-getrennte Erkennungsraten (0–1) |
 
 ## Ausgabe
 
